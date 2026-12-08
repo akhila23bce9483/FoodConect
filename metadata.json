@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "FoodLoop",
+  "description": "FoodLoop – Food Waste Redistribution Platform connecting Food Providers with Community Partners.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

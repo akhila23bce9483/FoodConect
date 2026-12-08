@@ -39,7 +39,7 @@ FoodLoop follows a layered client–server architecture:
 - `Partners` — Community partner registration, verification status, and service location
 - `FoodDonations` — Surplus food listings, quantities, preparation time, deadlines, and status
 - `DonationRequests` — Community partner acceptance/claim records linked to food listings
-- `PickupDetails` — Collector assignment, schedule, and QR verification records
+- `PickupDetails` — Community partner pickup assignment, schedule, and QR verification records
 - `Notifications` — In-app status and availability alerts
 
 ---
