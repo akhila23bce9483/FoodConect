@@ -1,14 +1,14 @@
 # FoodLoop – Food Waste Redistribution Platform
 
-FoodLoop is a web-based platform that connects food donors (restaurants, hotels, college canteens, wedding halls, and event organizers) with verified NGOs and food collection organizations to reduce food waste and redistribute surplus food efficiently.
+FoodLoop is a web-based platform that connects food providers (restaurants, hotels, college canteens, wedding halls, and event organizers) with verified community partners (shelters, community kitchens, charities, and food banks) to reduce food waste and redistribute surplus food efficiently.
 
 ---
 
 ## User Roles
 
-1. **Food Donor:** Registers surplus food donations, manages listings, and tracks collection status.
-2. **NGO / Food Collector:** Discovers available nearby donations, accepts requests, and updates pickup/delivery progress.
-3. **Admin:** Verifies NGO accounts, manages users, monitors donations, handles reported issues, and views platform analytics.
+1. **Food Provider:** Registers surplus food listings, manages donations, and tracks collection status.
+2. **Community Partner:** Discovers available nearby food listings, accepts requests, and updates pickup/delivery progress.
+3. **Admin:** Verifies community partner accounts, manages users, monitors food listings, handles reported issues, and views platform analytics.
 
 ---
 
@@ -34,11 +34,11 @@ FoodLoop follows a layered client–server architecture:
 
 ### Planned Core Database Entities
 
-- `Users` — Account credentials, roles (`DONOR`, `NGO`, `ADMIN`), and status
-- `Donors` — Donor organization/profile and location details
-- `NGOs` — NGO registration, verification status, and service location
+- `Users` — Account credentials, roles (`PROVIDER`, `PARTNER`, `ADMIN`), and status
+- `Providers` — Food provider organization/profile and location details
+- `Partners` — Community partner registration, verification status, and service location
 - `FoodDonations` — Surplus food listings, quantities, preparation time, deadlines, and status
-- `DonationRequests` — NGO acceptance/claim records linked to donations
+- `DonationRequests` — Community partner acceptance/claim records linked to food listings
 - `PickupDetails` — Collector assignment, schedule, and QR verification records
 - `Notifications` — In-app status and availability alerts
 
@@ -48,8 +48,8 @@ FoodLoop follows a layered client–server architecture:
 
 - [x] **Phase 1:** Project Setup, Layered Architecture, MySQL Connectivity & Health Check
 - [ ] **Phase 2:** User Registration & Role-Based Authentication (Spring Security + BCrypt)
-- [ ] **Phase 3:** Food Donation Management (Donor CRUD & Listings)
-- [ ] **Phase 4:** NGO Management & Donation Acceptance
+- [ ] **Phase 3:** Food Donation Management (Food Provider CRUD & Listings)
+- [ ] **Phase 4:** Community Partner Management & Donation Acceptance
 - [ ] **Phase 5:** Donation & Pickup Status Tracking
 - [ ] **Phase 6:** Location-Based Matching
 - [ ] **Phase 7:** QR-Based Pickup Verification
