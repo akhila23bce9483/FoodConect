@@ -1,4 +1,4 @@
-# FoodConnect – Food Waste Redistribution Platform
+# FoodConnect – Online Food Donation Platform
 
 FoodLoop is a web-based platform that connects food providers (restaurants, hotels, college canteens, wedding halls, and event organizers) with verified community partners (shelters, community kitchens, charities, and food banks) to reduce food waste and redistribute surplus food efficiently.
 
